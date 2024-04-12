@@ -1,5 +1,4 @@
 Descrição:
-Agendamento para barbearia
 O objetivo do sistema é eliminar a espera para cortes de cabelo ou barba. Com nosso serviço, você pode agendar seu horário rapidamente e evitar longas esperas na barbearia. O sistema contará com três áreas distintas:
 
 Área Administrativa: Essencial para os donos das barbearias, permitindo uma gestão eficiente dos agendamentos, acompanhamento das atividades e gerenciamento geral do negócio.
