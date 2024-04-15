@@ -9,3 +9,5 @@ O objetivo do sistema é eliminar a espera para cortes de cabelo ou barba. Com n
 
 Com esse sistema, proporcionamos conveniência para todos os envolvidos: os clientes têm seus serviços garantidos sem espera, os barbeiros têm uma visão clara de suas agendas, e os donos das barbearias podem gerenciar tudo de forma eficiente
 
+Link do backlog explicado: https://youtu.be/hdsx28V_jes
+
