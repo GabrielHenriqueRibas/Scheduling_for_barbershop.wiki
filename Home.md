@@ -16,3 +16,5 @@ Com esse sistema, proporcionamos conveniência para todos os envolvidos: os clie
 [Backlog](https://github.com/GabrielHenriqueRibas/Scheduling_for_barbershop/wiki/Backlog)
 
 [Figma](https://github.com/GabrielHenriqueRibas/Scheduling_for_barbershop/wiki/Figma)
+
+[Modelagem Banco de Dados](https://github.com/GabrielHenriqueRibas/Scheduling_for_barbershop/wiki/Backlog)
