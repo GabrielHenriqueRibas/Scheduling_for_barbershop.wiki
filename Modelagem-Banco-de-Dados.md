@@ -5,3 +5,6 @@
 
 
 [Video de Explicação](https://youtu.be/_nyplMNwhfU)
+
+[Videos de Correção]
+(https://youtu.be/UAlS0MP3K8U?si=LoU-zKcRNk22r1yg)
