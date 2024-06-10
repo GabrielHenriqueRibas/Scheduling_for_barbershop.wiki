@@ -1,6 +1,7 @@
 # **Modelagem Banco de Dados**
 
-![Captura de tela de 2024-05-27 19-33-31](https://github.com/GabrielHenriqueRibas/Scheduling_for_barbershop/assets/110944395/59534c5c-ad5c-4717-aa22-8384aa3796b8)
+
+![Captura de tela 2024-06-10 013630](https://github.com/GabrielHenriqueRibas/Scheduling_for_barbershop/assets/110944395/dfeeff45-457d-4716-924f-9500d9482c82)
 
 
 [Video de Explicação](https://youtu.be/_nyplMNwhfU)
